@@ -1,69 +1,38 @@
+[Home](../README.md)
+
 # Species Library
 
-91 species in full, 68 more lives, and the patterns that run underneath them. Made by Daniel, with Claude and Qwen. Built on 25 December 2026 from the live [Species Profiles](https://claude.ai/artifact/5jvtgTVeUuUX4ENPFV81Ek).
+91 species in full, 68 more lives, and the patterns that run underneath them. Each numbered folder holds **one file with everything in it**. Tap a name to open the file.
 
-## Where to go
-
-| I want to | Open |
+| Folder | What is inside |
 | --- | --- |
-| See every species at once, as flowers | [The seeds](Seeds/README.md) |
-| Read about one species | [The species](2%20Species/README.md) |
-| See who shows which feeling, wisdom, sense or substance | [At a glance](1%20At%20a%20glance.md) |
-| Meet creatures without a full profile yet | [More lives](3%20More%20lives/README.md) |
-| See what runs underneath many species | [Patterns](4%20Patterns/README.md) |
-| Read what the interactive pages add | [From the pages](5%20From%20the%20pages/README.md) |
-| Compare what one substance does across species | [Substance tables](6%20Substance%20tables/README.md) |
-| Read the long pieces, such as Human and Honeybee | [Documents](7%20Documents/README.md) |
-| Find the pages and films, or what is still missing | [Pages, films and what is still open](8%20Pages%2C%20films%20and%20what%20is%20still%20open.md) |
-| Add something new | [How to add](9%20How%20to%20add%20to%20the%20library.md) |
-| Take everything away in one file | [The whole library in one file](The%20whole%20library%20in%20one%20file/Species%20Profiles%20master%20file.md) |
-| Use it in a sheet, or give it to an AI | [Data](Data/README.md) |
+| **[01 At a glance](01%20At%20a%20glance/At%20a%20glance.md)** | Numbers, the list of species, who shows which feeling, and what the marks mean |
+| **[02 The 91 seeds](02%20The%2091%20seeds/The%2091%20seeds.png)** | One picture: every species as a flower, coloured by the feelings found |
+| **[03 Primates](03%20Primates/Primates.md)** | Human, Chimpanzee, Bonobo, Gorilla, Orangutan, Gibbons, Macaques, Vervets & green monkeys, Capuchins, Squirrel monkey, Common marmoset, Lemurs |
+| **[04 Mammals](04%20Mammals/Mammals.md)** | Dog, Red fox, Cat, Big cats, Elephant, Dolphin, Orca, Humpback whale, Sperm whale, Harbour seal, Bear, Raccoon, European badger, Eurasian otter, Sea otter, Horse, Cow, Sheep, Goat, Pig, Reindeer, Wallaby, Squirrel, Prairie dog, Bats, Rat, Mouse, European hedgehog, Star-nosed mole, Prairie vole, Guinea pig, Platypus |
+| **[05 Birds](05%20Birds/Birds.md)** | Crow, Eurasian magpie, Eurasian jay, Western jackdaw, African grey parrot, Kea, Pigeon, Chicken, Zebra finch, Great tit, European robin, Waxwing, Common cuckoo, Greater honeyguide, Barn owl, Mute swan, Canada goose |
+| **[06 Reptiles and fish](06%20Reptiles%20and%20fish/Reptiles%20and%20fish.md)** | Garter snake, Rattlesnake, Loggerhead sea turtle, Zebrafish, Brown trout, Shark, Manta rays, Cleaner wrasse, Giant moray, Elephantnose fish |
+| **[07 Molluscs and crustaceans](07%20Molluscs%20and%20crustaceans/Molluscs%20and%20crustaceans.md)** | Octopus, Common cuttlefish, Land snails, Crayfish, Mantis shrimp, Sacculina, Tongue-eating louse |
+| **[08 Insects and spiders](08%20Insects%20and%20spiders/Insects%20and%20spiders.md)** | Honeybee, Bumblebee, Ants, Fruit fly, Garden spider, Jumping spiders, Jewel wasp, Castor bean tick |
+| **[09 Worms and simplest animals](09%20Worms%20and%20simplest%20animals/Worms%20and%20simplest%20animals.md)** | Nematode worm, Planarian, Lancet liver fluke, Hydra, Hairworms |
+| **[10 More lives](10%20More%20lives/More%20lives.md)** | 68 creatures with findings but no full profile yet |
+| **[11 Patterns](11%20Patterns/Patterns.md)** | What runs underneath many species: care, helping, raising young, brains, substances |
+| **[12 From the pages](12%20From%20the%20pages/From%20the%20pages.md)** | What the interactive pages add, from the army ant to the elephant |
+| **[13 Substances](13%20Substances/Substances.md)** | The earlier tables: what each substance did across species |
+| **[14 Human](14%20Human/Human.md)** | The one species we can ask, whole |
+| **[15 Honeybee](15%20Honeybee/Honeybee.md)** | Everything about her in one file |
+| **[16 Wisdom documents](16%20Wisdom%20documents/Wisdom%20documents.md)** | Elephant, crow, octopus, hive, dolphin, humpback, monarch, honeyguide, wolf and chimpanzee |
+| **[17 Longer pieces](17%20Longer%20pieces/Longer%20pieces.md)** | The Care Underneath, The One and the Many, and The Honeyguide |
+| **[18 How to add and what is open](18%20How%20to%20add%20and%20what%20is%20open/How%20to%20add%20and%20what%20is%20open.md)** | Blank card to copy, links to the pages and films, and what is still missing |
+| **[19 Everything in one file](19%20Everything%20in%20one%20file/Species%20Profiles%20master%20file.md)** | The whole library as one file. Too big to read on GitHub, so download it |
+| **[20 One page each and data](20%20One%20page%20each%20and%20data/README.md)** | The same library cut into small pages, plus files for a spreadsheet or an AI |
 
-The one big file is too large for GitHub to show nicely on screen. Open it and press the download button.
-
-## How to read the marks
-
-| Mark | What it means |
-| --- | --- |
-| ★★★ | Strong evidence |
-| ★★ | Good evidence |
-| ★ | Thin or anecdotal |
-| ⚠ | Harm: a warning, never an experiment |
-| ✗ | A myth |
-| ○ | No lock for it in that body |
-| ◌ | Found in the body, behaviour not studied |
-| in words | Only people can report it |
-| Repeated studies | Seen by more than one study |
-| One study | Seen once, so hold it lightly |
-| Field observation | Watched in the wild, not tested |
-| Debated | Researchers disagree about it |
-| A blank | Not found yet. It never means no |
-
-**Feelings** are our reading of behaviour, not a measure of what is felt. **Locks and keys:** a key is a substance, and a lock is the place in the body it fits.
-
-Behaviour only, never dosage. This is a map of inner lives, not a guide to substances. Never give any of these to an animal.
-
-Findings added in December 2026 were mostly read as abstracts, extracts and reports. Check the full paper before quoting one.
-
-Newer neuron figures come from Jardim-Messeder et al. 2017, dos Santos et al. 2020 (wallaby), Avelino-de-Souza et al. 2025 (whales), Kazu et al. 2014 (antelopes) and Wikipedia’s list of animals by number of neurons, with a few estimates. Qwen helped with the search. “Never counted” means that neither Qwen nor Claude could find a count.
-
-## Where two parts disagree
-
-**The species and more lives (folders 2 and 3) are the newest and win.** Folders 4 to 7 were written earlier and are kept as they were. These are the differences found on 25 December 2026:
-
-- **Ants and hydrogen peroxide.** Older text says healthy ants avoid it (pattern 3 and the leanings in folder 4, and the One Key and Same Wisdom pages in folder 5). The library now says sick colonies ate more of it than healthy ones, every colony still ate more plain food, and in half-infected colonies healthy ants took it too.
-- **Fruit flies and psilocybin.** Now ★★ instead of ★, and only in males. The males were also more active in general.
-- **Garden spiders and psilocybin.** The library adds that none of 33 spiders built a web the next day at the higher amount, and compares them with weighted spiders.
-- **Octopus and MDMA.** The library adds that only four octopuses were given it.
-- **The honeybee file (folder 7).** The library has added four things since: morphine and the question of pain, dopamine, the missing closeness key, and a fuller cannabis finding, where her body isn’t blind to hemp even though no lock is known. So its cannabis entry (S4) now needs softening. The library’s dance card has also been corrected from “watching” to “following”, as that file asked.
-- **The human file (folder 7).** It left the human row of the care map unopened. The map in folder 4 marks 16 of the 18 ways of caring for humans. The two without a mark are preparing before birth, and borrowing another’s care.
-- **Closest kin.** The human file counts shared signs only (chimpanzee, then elephant and dog). The profile in folder 2 counts signs, wisdom, senses and substances together, so it gives different neighbours.
-- **Species counts.** The patterns in folder 4 were first drawn from 68 species. The Care Underneath and the care map cover 88, and the brains table 90. The library now holds 91.
+Built on 25 December 2026 from the Species Profiles master file. Made by Daniel, with Claude and Qwen.
 
 ## For Claude, or any AI opening this
 
-1. Start here. For one species, open its own file in `2 Species`. For everything at once, use `Data/species-library.json`.
+1. For a species, open the file for its group in folders 03 to 09. For everything at once, use `20 One page each and data/Data/species-library.json`.
 2. Add, and never remove. Older versions and older folders stay.
 3. Tell Daniel about any change that isn’t simply adding something new.
 4. Keep each finding’s evidence mark and source. Write *unconfirmed* when a source couldn’t be opened.
-5. A new finding goes in the species file first, then in the one big file and the data, so that all three match.
+5. The text in folder 20 repeats folders 01 to 18. A new finding goes in the group file, the master file and folder 20, so that they all match.
