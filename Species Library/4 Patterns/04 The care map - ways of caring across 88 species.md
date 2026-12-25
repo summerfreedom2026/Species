@@ -1,0 +1,118 @@
+[Library](../README.md) · [The patterns underneath](README.md)
+
+# The care map: ways of caring across 88 species
+
+**What earns a mark**
+
+- **Heals & rests itself:** Looks after its own body: self-medication, wound care, grooming for health, recovery sleep or rest, regrowth.
+- **Prepares before birth:** Does more than make the egg: builds or digs a nest, den or burrow; hides, wraps or places eggs somewhere safer; carries and nourishes young inside the body.
+- **Mother cares for young:** The mother looks after her young after birth or hatching in any way.
+- **Father cares for young:** The father looks after the young or the mother on the nest: carrying, feeding, guarding, grooming.
+- **Others help raise young:** Animals other than the parents help: helpers, babysitting, nursing young that are not their own, colony care.
+- **Feeds young from own body:** Food made in the parent’s body: milk, crop milk, glandular secretions, yolk-milk, placenta-like feeding.
+- **Brings food to the young:** Catches, carries or shares food with the young, or with the partner who is tending them.
+- **Carries or keeps young close:** Carries the young, keeps them in a pouch or nest with it, huddles with them, or stays with them as they travel.
+- **Guards the young:** Actively defends eggs or young against a threat: attacking, mobbing, scolding, forming a circle, leading predators away.
+- **Young learn from elders:** The young learn skills, food choices or calls by watching, following or being answered by parents or elders.
+- **Bonds with partners & friends:** Adults keep bonds by grooming, preening, duets, food sharing, staying close, pairing for life.
+- **Comforts the hurting:** Goes to a distressed, injured or defeated companion and calms or helps it.
+- **Helps strangers:** Helps unrelated or unfamiliar individuals of its own kind with nothing obvious in return.
+- **Helps other species:** Gives care or service to another species: cleaning, partnership, sharing shelter.
+- **Tends the land:** Its living helps the wider living world: carrying seeds, pollinating, making homes for others, feeding the ecosystem.
+- **Passes care down generations:** Care received shapes care given later, or elders’ knowledge protects the young.
+- **Stays with the dead:** Shows sustained attention to dead companions: carrying, touching, gathering around them.
+- **Borrows another’s care:** Gets another animal to give the care it would give its own young or itself.
+- **No care for young found yet:** No care for its eggs or young has been documented. An honest gap, not proof that none exists.
+
+**Species by species.** “To check” means very likely, but still needing a source.
+
+- **Human** (16): Heals & rests itself; Mother cares for young; Father cares for young; Others help raise young; Feeds young from own body; Brings food to the young; Carries or keeps young close; Guards the young; Young learn from elders; Bonds with partners & friends; Comforts the hurting; Helps strangers; Helps other species; Tends the land; Passes care down generations; Stays with the dead
+- **Chimpanzee** (13): Heals & rests itself; Mother cares for young; Others help raise young; Feeds young from own body; Brings food to the young; Carries or keeps young close; Guards the young; Young learn from elders; Bonds with partners & friends; Comforts the hurting; Tends the land; Passes care down generations; Stays with the dead
+- **Bonobo** (11): Heals & rests itself; Mother cares for young; Others help raise young; Feeds young from own body; Brings food to the young; Carries or keeps young close; Bonds with partners & friends; Comforts the hurting; Helps strangers; Tends the land; Passes care down generations. To check: Guards the young; Young learn from elders
+- **Gorilla** (12): Heals & rests itself; Mother cares for young; Father cares for young; Others help raise young; Feeds young from own body; Carries or keeps young close; Guards the young; Young learn from elders; Bonds with partners & friends; Comforts the hurting; Tends the land; Stays with the dead
+- **Orangutan** (7): Heals & rests itself; Mother cares for young; Feeds young from own body; Brings food to the young; Carries or keeps young close; Young learn from elders; Tends the land
+- **Gibbons** (7): Heals & rests itself; Mother cares for young; Father cares for young; Feeds young from own body; Carries or keeps young close; Bonds with partners & friends; Tends the land. To check: Guards the young
+- **Macaques** (10): Heals & rests itself; Mother cares for young; Others help raise young; Feeds young from own body; Carries or keeps young close; Guards the young; Young learn from elders; Bonds with partners & friends; Comforts the hurting; Helps strangers
+- **Vervets & green monkeys** (7): Mother cares for young; Others help raise young; Feeds young from own body; Carries or keeps young close; Young learn from elders; Bonds with partners & friends; Passes care down generations. To check: Guards the young
+- **Capuchins** (7): Mother cares for young; Feeds young from own body; Brings food to the young; Carries or keeps young close; Young learn from elders; Helps strangers; Helps other species
+- **Squirrel monkey** (9): Prepares before birth; Mother cares for young; Others help raise young; Feeds young from own body; Carries or keeps young close; Guards the young; Young learn from elders; Helps other species; Tends the land
+- **Common marmoset** (8): Mother cares for young; Father cares for young; Others help raise young; Feeds young from own body; Brings food to the young; Carries or keeps young close; Young learn from elders; Helps strangers
+- **Lemurs** (9): Heals & rests itself; Mother cares for young; Father cares for young; Others help raise young; Feeds young from own body; Carries or keeps young close; Guards the young; Bonds with partners & friends; Tends the land
+- **Dog** (13): Heals & rests itself; Prepares before birth; Mother cares for young; Father cares for young; Others help raise young; Feeds young from own body; Brings food to the young; Carries or keeps young close; Guards the young; Bonds with partners & friends; Comforts the hurting; Helps strangers; Helps other species
+- **Red fox** (11): Prepares before birth; Mother cares for young; Father cares for young; Others help raise young; Feeds young from own body; Brings food to the young; Carries or keeps young close; Guards the young; Young learn from elders; Bonds with partners & friends; Helps other species
+- **Cat** (10): Heals & rests itself; Prepares before birth; Mother cares for young; Others help raise young; Feeds young from own body; Brings food to the young; Carries or keeps young close; Guards the young; Young learn from elders; Bonds with partners & friends
+- **Big cats** (10): Heals & rests itself; Prepares before birth; Mother cares for young; Others help raise young; Feeds young from own body; Brings food to the young; Carries or keeps young close; Guards the young; Young learn from elders; Bonds with partners & friends
+- **Elephant** (11): Heals & rests itself; Mother cares for young; Others help raise young; Feeds young from own body; Carries or keeps young close; Guards the young; Young learn from elders; Bonds with partners & friends; Comforts the hurting; Passes care down generations; Stays with the dead
+- **Dolphin** (10): Heals & rests itself; Mother cares for young; Others help raise young; Feeds young from own body; Carries or keeps young close; Young learn from elders; Bonds with partners & friends; Comforts the hurting; Helps other species; Stays with the dead. To check: Guards the young
+- **Orca** (10): Mother cares for young; Others help raise young; Feeds young from own body; Brings food to the young; Carries or keeps young close; Young learn from elders; Bonds with partners & friends; Helps other species; Passes care down generations; Stays with the dead. To check: Guards the young
+- **Humpback whale** (8): Heals & rests itself; Mother cares for young; Feeds young from own body; Carries or keeps young close; Guards the young; Helps other species; Tends the land; Stays with the dead
+- **Sperm whale** (8): Mother cares for young; Others help raise young; Feeds young from own body; Carries or keeps young close; Guards the young; Young learn from elders; Bonds with partners & friends; Helps strangers
+- **Harbour seal** (4): Mother cares for young; Others help raise young; Feeds young from own body; Carries or keeps young close
+- **Bear** (8): Heals & rests itself; Prepares before birth; Mother cares for young; Others help raise young; Feeds young from own body; Carries or keeps young close; Guards the young; Tends the land. To check: Young learn from elders
+- **Raccoon** (6): Prepares before birth; Mother cares for young; Feeds young from own body; Carries or keeps young close; Guards the young; Bonds with partners & friends. To check: Young learn from elders
+- **European badger** (8): Heals & rests itself; Prepares before birth; Mother cares for young; Others help raise young; Feeds young from own body; Carries or keeps young close; Bonds with partners & friends; Helps other species. To check: Guards the young
+- **Eurasian otter** (6): Prepares before birth; Mother cares for young; Feeds young from own body; Brings food to the young; Carries or keeps young close; Young learn from elders. To check: Guards the young
+- **Sea otter** (7): Mother cares for young; Feeds young from own body; Brings food to the young; Carries or keeps young close; Guards the young; Young learn from elders; Stays with the dead
+- **Horse** (7): Heals & rests itself; Mother cares for young; Others help raise young; Feeds young from own body; Carries or keeps young close; Guards the young; Bonds with partners & friends
+- **Cow** (6): Heals & rests itself; Mother cares for young; Feeds young from own body; Carries or keeps young close; Guards the young; Bonds with partners & friends
+- **Sheep** (7): Heals & rests itself; Mother cares for young; Feeds young from own body; Carries or keeps young close; Guards the young; Young learn from elders; Bonds with partners & friends
+- **Goat** (5): Heals & rests itself; Mother cares for young; Feeds young from own body; Carries or keeps young close; Bonds with partners & friends. To check: Guards the young
+- **Pig** (7): Heals & rests itself; Prepares before birth; Mother cares for young; Feeds young from own body; Carries or keeps young close; Guards the young; Bonds with partners & friends
+- **Reindeer** (6): Heals & rests itself; Mother cares for young; Others help raise young; Feeds young from own body; Carries or keeps young close; Bonds with partners & friends. To check: Guards the young; Young learn from elders
+- **Wallaby** (5): Heals & rests itself; Prepares before birth; Mother cares for young; Feeds young from own body; Carries or keeps young close
+- **Squirrel** (8): Heals & rests itself; Prepares before birth; Mother cares for young; Others help raise young; Feeds young from own body; Carries or keeps young close; Guards the young; Bonds with partners & friends
+- **Prairie dog** (8): Heals & rests itself; Prepares before birth; Mother cares for young; Others help raise young; Feeds young from own body; Guards the young; Bonds with partners & friends; Tends the land
+- **Bats** (8): Heals & rests itself; Mother cares for young; Feeds young from own body; Carries or keeps young close; Young learn from elders; Bonds with partners & friends; Helps strangers; Tends the land
+- **Rat** (8): Heals & rests itself; Prepares before birth; Mother cares for young; Feeds young from own body; Carries or keeps young close; Comforts the hurting; Helps strangers; Passes care down generations. To check: Bonds with partners & friends
+- **Mouse** (9): Heals & rests itself; Prepares before birth; Mother cares for young; Others help raise young; Feeds young from own body; Carries or keeps young close; Guards the young; Bonds with partners & friends; Comforts the hurting
+- **European hedgehog** (6): Heals & rests itself; Prepares before birth; Mother cares for young; Others help raise young; Feeds young from own body; Carries or keeps young close. To check: Guards the young
+- **Star-nosed mole** (4): Prepares before birth; Mother cares for young; Feeds young from own body; Bonds with partners & friends
+- **Prairie vole** (11): Heals & rests itself; Prepares before birth; Mother cares for young; Father cares for young; Others help raise young; Feeds young from own body; Carries or keeps young close; Guards the young; Bonds with partners & friends; Comforts the hurting; Passes care down generations
+- **Guinea pig** (8): Heals & rests itself; Mother cares for young; Others help raise young; Feeds young from own body; Carries or keeps young close; Guards the young; Bonds with partners & friends; Comforts the hurting
+- **Platypus** (5): Heals & rests itself; Prepares before birth; Mother cares for young; Feeds young from own body; Carries or keeps young close
+- **Crow** (12): Prepares before birth; Mother cares for young; Father cares for young; Others help raise young; Brings food to the young; Guards the young; Young learn from elders; Bonds with partners & friends; Comforts the hurting; Helps other species; Passes care down generations; Stays with the dead
+- **Eurasian magpie** (6): Prepares before birth; Mother cares for young; Father cares for young; Brings food to the young; Guards the young; Bonds with partners & friends
+- **Eurasian jay** (7): Prepares before birth; Mother cares for young; Father cares for young; Brings food to the young; Guards the young; Bonds with partners & friends; Tends the land
+- **Western jackdaw** (6): Prepares before birth; Mother cares for young; Father cares for young; Brings food to the young; Guards the young; Bonds with partners & friends
+- **African grey parrot** (5): Prepares before birth; Mother cares for young; Father cares for young; Bonds with partners & friends; Helps strangers. To check: Brings food to the young
+- **Kea** (6): Prepares before birth; Mother cares for young; Father cares for young; Brings food to the young; Young learn from elders; Bonds with partners & friends
+- **Pigeon** (7): Heals & rests itself; Prepares before birth; Mother cares for young; Father cares for young; Feeds young from own body; Carries or keeps young close; Bonds with partners & friends
+- **Chicken** (8): Heals & rests itself; Prepares before birth; Mother cares for young; Brings food to the young; Carries or keeps young close; Guards the young; Young learn from elders; Comforts the hurting
+- **Zebra finch** (7): Heals & rests itself; Prepares before birth; Mother cares for young; Father cares for young; Feeds young from own body; Brings food to the young; Bonds with partners & friends. To check: Young learn from elders
+- **Great tit** (6): Prepares before birth; Mother cares for young; Father cares for young; Brings food to the young; Guards the young; Bonds with partners & friends. To check: Carries or keeps young close
+- **European robin** (3): Mother cares for young; Father cares for young; Brings food to the young. To check: Prepares before birth; Carries or keeps young close; Guards the young
+- **Waxwing** (6): Prepares before birth; Mother cares for young; Father cares for young; Brings food to the young; Guards the young; Young learn from elders
+- **Common cuckoo** (1): Borrows another’s care
+- **Barn owl** (7): Heals & rests itself; Mother cares for young; Father cares for young; Others help raise young; Brings food to the young; Bonds with partners & friends; Tends the land. To check: Guards the young
+- **Mute swan** (3): Mother cares for young; Father cares for young; Bonds with partners & friends. To check: Prepares before birth; Brings food to the young; Carries or keeps young close; Guards the young
+- **Canada goose** (4): Mother cares for young; Father cares for young; Carries or keeps young close; Bonds with partners & friends. To check: Prepares before birth; Others help raise young; Guards the young; Young learn from elders
+- **Garter snake** (4): Heals & rests itself; Prepares before birth; Bonds with partners & friends; Borrows another’s care
+- **Rattlesnake** (6): Heals & rests itself; Mother cares for young; Carries or keeps young close; Guards the young; Bonds with partners & friends; Helps other species
+- **Loggerhead sea turtle** (2): Heals & rests itself; Prepares before birth
+- **Zebrafish** (3): Heals & rests itself; Bonds with partners & friends; No care for young found yet
+- **Brown trout** (3): Heals & rests itself; Prepares before birth; Bonds with partners & friends
+- **Shark** (4): Heals & rests itself; Prepares before birth; Bonds with partners & friends; Tends the land
+- **Manta rays** (6): Heals & rests itself; Prepares before birth; Feeds young from own body; Bonds with partners & friends; Helps other species; Tends the land
+- **Cleaner wrasse** (4): Heals & rests itself; Bonds with partners & friends; Helps other species; No care for young found yet
+- **Giant moray** (2): Helps other species; No care for young found yet
+- **Elephantnose fish** (1): No care for young found yet
+- **Octopus** (5): Heals & rests itself; Mother cares for young; Feeds young from own body; Guards the young; Helps other species
+- **Common cuttlefish** (2): Heals & rests itself; Prepares before birth
+- **Land snails** (2): Heals & rests itself; Prepares before birth
+- **Crayfish** (4): Heals & rests itself; Mother cares for young; Feeds young from own body; Carries or keeps young close
+- **Mantis shrimp** (3): Mother cares for young; Carries or keeps young close; Bonds with partners & friends
+- **Sacculina** (1): Borrows another’s care
+- **Tongue-eating louse** (2): Mother cares for young; Carries or keeps young close
+- **Honeybee** (6): Heals & rests itself; Mother cares for young; Others help raise young; Bonds with partners & friends; Comforts the hurting; Tends the land
+- **Bumblebee** (3): Heals & rests itself; Mother cares for young; Others help raise young
+- **Ants** (6): Heals & rests itself; Mother cares for young; Others help raise young; Brings food to the young; Comforts the hurting; Tends the land
+- **Fruit fly** (3): Heals & rests itself; Prepares before birth; Bonds with partners & friends
+- **Garden spider** (3): Heals & rests itself; Prepares before birth; Guards the young
+- **Jumping spiders** (3): Heals & rests itself; Mother cares for young; Feeds young from own body
+- **Jewel wasp** (4): Heals & rests itself; Prepares before birth; Mother cares for young; Borrows another’s care
+- **Castor bean tick** (1): No care for young found yet
+- **Nematode worm** (4): Heals & rests itself; Mother cares for young; Feeds young from own body; Passes care down generations
+- **Planarian** (2): Heals & rests itself; No care for young found yet
+- **Lancet liver fluke** (2): Heals & rests itself; No care for young found yet
+- **Hydra** (3): Heals & rests itself; Feeds young from own body; Helps other species
+- **Hairworms** (2): Heals & rests itself; No care for young found yet
